@@ -1,0 +1,123 @@
+[
+    {
+        "id": "1",
+        "name": "Velvet Sunset Palette",
+        "description": "Deep reds and burnt oranges for a luxurious, evening-inspired matte finish.",
+        "price": 28.50,
+        "image_url": "../images/palette1.png",
+        "category": "Matte"
+    },
+    {
+        "id": "2",
+        "name": "Nude Daydream Palette",
+        "description": "Subtle browns and soft pinks perfect for an effortless, polished daily look.",
+        "price": 24.99,
+        "image_url": "../images/palette2.png",
+        "category": "Nude"
+    },
+    {
+        "id": "3",
+        "name": "Shimmer Berry Palette",
+        "description": "Rich berry hues with a metallic sheen for a vibrant, shimmering effect.",
+        "price": 32.00,
+        "image_url": "../images/palette3.png",
+        "category": "Shimmer"
+    },
+    {
+        "id": "4",
+        "name": "Rose Garden Palette",
+        "description": "A bouquet of soft pinks and rosy mauves, inspired by a fresh garden bloom.",
+        "price": 23.50,
+        "image_url": "../images/palette4.png",
+        "category": "Pink"
+    },
+    {
+        "id": "5",
+        "name": "Midnight Bloom Palette",
+        "description": "Mysterious, deep jewel tones of plum and wine for a dramatic night-time look.",
+        "price": 30.99,
+        "image_url": "../images/palette5.png",
+        "category": "Dark"
+    },
+    {
+        "id": "6",
+        "name": "Coral Reef Palette",
+        "description": "Vibrant corals and tropical oranges, bringing a pop of summer color.",
+        "price": 26.00,
+        "image_url": "../images/palette6.png",
+        "category": "Coral"
+    },
+    {
+        "id": "7",
+        "name": "Desert Rose Palette",
+        "description": "Earthy tones of terracotta, dusty pink, and warm neutrals for a sophisticated matte finish.",
+        "price": 25.00,
+        "image_url": "../images/palette7.png",
+        "category": "Warm"
+    },
+    {
+        "id": "8",
+        "name": "Ruby Red Palette",
+        "description": "Classic and bold shades of true red, perfect for making a timeless statement.",
+        "price": 27.50,
+        "image_url": "../images/palette8.png",
+        "category": "Red"
+    },
+    {
+        "id": "9",
+        "name": "Golden Hour Palette",
+        "description": "Warm golds, peaches, and light bronzes designed to capture that perfect evening light.",
+        "price": 29.50,
+        "image_url": "../images/palette9.png",
+        "category": "Shimmer"
+    },
+    {
+        "id": "10",
+        "name": "Frosted Petal Palette",
+        "description": "Soft, cool-toned pinks and lilacs with an iridescent, frosty finish.",
+        "price": 24.00,
+        "image_url": "../images/palette10.png",
+        "category": "Cool"
+    },
+    {
+        "id": "11",
+        "name": "Ocean Kiss Palette",
+        "description": "Unique palette featuring sheer blues, vibrant aquas, and glossy finishes for a modern look.",
+        "price": 31.50,
+        "image_url": "../images/palette11.png",
+        "category": "Unique"
+    },
+    {
+        "id": "12",
+        "name": "Spiced Cinnamon Palette",
+        "description": "Rich, warm browns and deep russets with a hint of spice and warmth.",
+        "price": 26.50,
+        "image_url": "../images/palette12.png",
+        "category": "Brown"
+    },
+    {
+        "id": "13",
+        "name": "Sweet Peach Palette",
+        "description": "Luscious, juicy peach and apricot shades for a soft, fruity daytime look.",
+        "price": 22.99,
+        "image_url": "../images/palette13.png",
+        "category": "Peach"
+    },
+    {
+        "id": "14",
+        "name": "Mystic Violet Palette",
+        "description": "Deep, enchanting violets and magentas, perfect for bold, captivating lips.",
+        "price": 28.99,
+        "image_url": "../images/palette14.png",
+        "category": "Plum"
+    },
+    {
+        "id": "15",
+        "name": "Barely There Palette",
+        "description": "The ultimate collection of sheer nudes and subtle glosses for a 'your lips but better' finish.",
+        "price": 21.00,
+        "image_url": "../images/palette15.png",
+        "category": "Nude"
+    }
+
+]

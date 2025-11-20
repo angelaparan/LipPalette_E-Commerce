@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Cart - LIP PALETTE</title>
+    <link rel="stylesheet" href="../css/index.css">
+</head>
+<body>
+
+<header>
+    <div class="container">
+        <a href="../index.html" class="logo">LIP PALETTE</a>
+        <nav>
+            <a href="../index.html">Home</a>
+            <a href="products.html">Shop</a>
+            <a href="about.html">About Us</a>
+            <a href="cart.html">Cart</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+    <h2>Your Cart</h2>
+
+    <section id="cart-items" style="margin-top: 30px;">
+        <p class="loading-message">Loading your cart...</p>
+    </section>
+
+    <div id="cart-summary" style="margin-top: 30px; text-align: right; font-size: 1.3em; font-weight: bold;"></div>
+
+    <!-- Customer Info -->
+    <div id="order-info" style="margin-top:30px; display:none;">
+        <h3>Customer Information</h3>
+        <input id="cust-name" type="text" placeholder="Full Name" required>
+        <input id="cust-email" type="email" placeholder="Email" required>
+        <input id="cust-phone" type="text" placeholder="Phone Number" required>
+        <input id="cust-address" type="text" placeholder="Delivery Address" required>
+    </div>
+
+    <button id="order-button" 
+        style="display:none; margin-top: 20px; background: #e91e63; color: white; padding: 12px 25px;
+               border: none; border-radius: 6px; cursor: pointer; float: right;">
+        Place Order
+    </button>
+
+</main>
+
+
+
+<script src="../js/script.js"></script>
+</body>
+</html>
